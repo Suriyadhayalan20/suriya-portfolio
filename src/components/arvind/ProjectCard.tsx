@@ -119,7 +119,12 @@ export default function ProjectCard({ project, index, totalCards, progress }: Pr
             </div>
           ) : null}
 
-          {project.href ? <LiveProjectButton href={project.href} /> : null}
+          {project.href ? (
+            <LiveProjectButton
+              href={project.href}
+              label={project.href.includes("github.com") ? "View on GitHub" : "Live Project"}
+            />
+          ) : null}
         </div>
 
         {/* Right: image */}
