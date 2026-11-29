@@ -146,6 +146,38 @@
   ],
   "projects": [
     {
+      "id": "opsmind",
+      "title": "OpsMind — Multi-Industry Agentic AI Platform",
+      "subtitle": "RAG · Structured Outputs · Multi-LLM",
+      "description": "One AI platform for many industries (Insurance, E-commerce, HR, Banking). A company adds its files and people ask questions in a chat; the AI answers only from those files with cited sources, and classifies support tickets into a strict JSON format. A new industry is added with a single YAML file — no code change.",
+      "highlights": [
+        "Config-driven multi-industry design: each industry (Insurance, E-commerce, HR, Banking) is one YAML file holding its system prompt, ticket categories, and few-shot examples — adding an industry needs zero code changes",
+        "Retrieval-Augmented Generation from scratch: section-based chunking, Gemini / Ollama embeddings, cosine-similarity retrieval over a JSON vector index, and answers that cite the source file and section or say \"I don't know\"",
+        "Measured RAG impact: on a 16-question eval set, factual accuracy went from 25% without RAG to 100% with RAG, and correct \"I don't know\" refusals from 0% to 100% (no invented answers)",
+        "Structured-output ticket classifier: returns category, priority, sentiment, summary and needs-human flag as validated JSON; prompt v2 raised accuracy on 24 labeled tickets to 92% category, 83% priority and 100% valid JSON",
+        "Provider-agnostic LLM layer: switch between Anthropic Claude, Google Gemini and local Ollama (Llama 3.2) with one .env setting, including streaming answers and automatic retry when the API is busy",
+        "Production-minded engineering: FastAPI with Pydantic validation, streaming chat UI, 44 automated pytest tests using a fake model (no API cost), Docker / docker-compose, and a written decision log for every design choice"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "Claude API",
+        "Gemini API",
+        "Ollama",
+        "Embeddings",
+        "Structured Outputs",
+        "Pydantic",
+        "Pytest",
+        "Docker",
+        "LLM Evals"
+      ],
+      "role": "AI Engineer",
+      "year": "2026",
+      "link": "https://github.com/Suriyadhayalan20/OpsMind",
+      "image": ""
+    },
+    {
       "id": "salesrocks-ai",
       "title": "SalesRocks — Enterprise AI Sales Platform",
       "subtitle": "RAG · Generative AI · AI Agents",
