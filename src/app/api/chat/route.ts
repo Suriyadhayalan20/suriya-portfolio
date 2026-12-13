@@ -22,22 +22,22 @@ const getLocalResponse = (query: string): string => {
 
     // Who is Suriya / About
     if (has("about", "summary", "tell me about", "who is suriya", "who's suriya", "introduce", "background", "profile", "describe")) {
-        return `Sure, happy to introduce him! 🙌 Suriya is an AI Engineer from ${profile.location} with ${profile.yearsOfExperience} years of experience in production Generative AI, Agentic AI, and Computer Vision. He specializes in autonomous multi-agent systems with LangGraph, enterprise RAG with ChromaDB and pgvector, real-time proctoring with OpenCV & MediaPipe, and automated LLMOps evals. Want to explore a specific project or skill?`;
+        return `Sure, happy to introduce him! 🙌 Suriya is an AI Engineer from ${profile.location} with ${profile.yearsOfExperience} years of experience building production Generative AI, Agentic AI and LLMOps solutions, with strong skills in Machine Learning, Deep Learning and NLP. He built SalesRocks (an AI sales platform with RAG and an AI agent), a meeting bot that catches deepfakes and liveness tricks, live eye tracking for interviews, and OpsMind (a multi-industry AI assistant with RAG). Want to explore a specific project or skill?`;
     }
 
-    // RAG / search / ChromaDB
-    if (has("rag", "retrieval", "chroma", "chromadb", "embedding", "vector", "pgvector", "semantic", "ask ai")) {
-        return "Suriya builds enterprise-grade RAG and vector retrieval systems! 🔎\n\n• SalesRocks Ask AI: contextual question-answering across calls, emails, leads, and deals using Gemini embeddings and PostgreSQL + pgvector with source citations.\n• ChromaDB vector storage: implemented in the Autonomous Research Agent and Electricity Assistant for rapid semantic retrieval, document ingestion, and tariff advisory.\n• Enterprise safety: PII masking before embedding, context window optimization, and semantic reranking.";
+    // RAG / search / vectors
+    if (has("rag", "retrieval", "embedding", "vector", "pgvector", "semantic", "ask ai")) {
+        return "Suriya builds RAG systems that show their sources! 🔎\n\n• SalesRocks Ask AI: answers questions from sales calls, emails, leads and CRM records using Gemini embeddings + PostgreSQL pgvector, with the source of every answer.\n• OpsMind: RAG built from scratch (section chunking, embeddings, cosine-similarity search). On a 16-question test set, correct answers went from 25% to 100%, and it says \"I don't know\" instead of making things up (0% to 100%).\n• Safety: PII masking before data reaches the AI, Zod checks on AI output, and audit logs.";
     }
 
     // Agents / LangGraph / tool calling / evals
     if (has("agent", "langgraph", "langraph", "tool call", "tool use", "function call", "do ai", "eval", "human in the loop", "approval", "multi-agent")) {
-        return "Agentic AI is one of Suriya's primary specialties! 🛠️\n\n• LangGraph Multi-Agent Systems: built SalesRocks Do AI for autonomous CRM task planning and execution with strict human approval gates.\n• Autonomous AI Research Agent: orchestrates specialized LangGraph nodes (Planner, Web Researcher, Fact Checker, Writer) with dynamic web search and ChromaDB memory.\n• Vision Agent: multi-modal AI agent orchestrating 13 computer vision tools via LLM function calling.\n• Safe AI & Evals: dual Zod schema validation, audit logging, and automated test suites (32 known-answer + 10 system invariant checks).";
+        return "Agentic AI is one of Suriya's main specialties! 🛠️\n\n• SalesRocks Do AI: an AI agent (LangGraph + tool calling) that plans CRM tasks like lead scoring, email drafts and deal updates, and runs them only after a person approves.\n• Safe & reliable: Zod checks on AI output, PII masking, audit logs, 32 automatic AI eval checks, and automatic failover between Gemini and Claude.\n• OpsMind: structured-output ticket classifier (92% category accuracy, 100% valid JSON on 24 labeled tickets), plus a LoRA fine-tune of Qwen2.5-1.5B for the same task.";
     }
 
     // Deepfake / computer vision / eye tracking
-    if (has("deepfake", "tensorflow", "mediapipe", "meeting guardian", "computer vision", "vision", "proctor", "interview", "eye tracking", "lip-sync", "lip sync", "gaze", "yolo")) {
-        return "Suriya has built advanced computer vision and interview proctoring systems! 🤖\n\n• Live Eye Tracking & Lip-Sync Detection: built with Python, OpenCV, and MediaPipe to track 3D iris gaze for look-away detection and phoneme-to-mouth synchronization, capturing automated video proof.\n• Meeting Bot — Deepfake Guardian: joins Google Meet, Teams, and Zoom interviews to catch synthetic faces, cloned voices, and liveness bypass tricks in real time.\n• Vision Agent: multi-modal AI assistant integrating 13 tools including YOLO11, RapidOCR, and OpenCV YuNet.";
+    if (has("deepfake", "tensorflow", "mediapipe", "meeting guardian", "computer vision", "vision", "proctor", "interview", "eye tracking", "gaze", "liveness", "face swap")) {
+        return "Suriya has built computer vision and interview fraud detection at Atna AI! 🤖\n\n• Live Eye Tracking: Python, OpenCV and MediaPipe follow the candidate's eyes, show when they look away from the screen, and save short video proof.\n• Meeting Bot: joins Google Meet, Teams and Zoom interviews and catches fake faces, face swaps, AI-cloned voices and liveness tricks.\n• Live dashboard: per-person risk scores, instant alerts, tab-switch tracking, video recording, and risk reports exported to CSV, JSON and PDF.";
     }
 
     // General AI / LLM
@@ -47,8 +47,8 @@ const getLocalResponse = (query: string): string => {
     }
 
     // Database & Vector Storage
-    if (has("database", "mongo", "postgres", "sql", "data storage", "vector db", "chroma", "chromadb", "pgvector")) {
-        return "For vector databases and data engineering, Suriya leverages ChromaDB, PostgreSQL + pgvector, MongoDB, and SQLAlchemy. 🗄️ ChromaDB and pgvector power his vector search, hybrid retrieval, and knowledge ingestion pipelines.";
+    if (has("database", "mongo", "postgres", "sql", "data storage", "vector db", "pgvector", "pydantic", "zod")) {
+        return "For data, Suriya works with PostgreSQL + pgvector, MongoDB and SQLAlchemy, and validates data with Pydantic and Zod. 🗄️ pgvector powers the RAG search in SalesRocks Ask AI.";
     }
 
     // Skills / stack
@@ -71,7 +71,7 @@ const getLocalResponse = (query: string): string => {
     // Experience
     if (has("experience", "job", "company", "career", "years", "worked", "employer", "currently")) {
         const history = experience.map(e => `• ${e.company} — ${e.role} (${e.period})`).join("\n");
-        return `Suriya has ${profile.yearsOfExperience} years of experience:\n\n${history}\n\nRight now he is a Junior AI Engineer at Atna AI, building production-focused Generative AI, Agentic AI, and Computer Vision solutions. 📈`;
+        return `Suriya has ${profile.yearsOfExperience} years of experience:\n\n${history}\n\nRight now he is an AI Engineer at Atna AI, building production-focused Generative AI, Agentic AI, and Computer Vision solutions. 📈`;
     }
 
     // Why hire / strengths
@@ -86,7 +86,7 @@ const getLocalResponse = (query: string): string => {
 
     // Learning / future / goals
     if (has("learning", "currently learning", "future", "goal", "aspire", "ambition", "improve", "growing")) {
-        return "He's always pushing boundaries! 🌱 Right now Suriya is diving deeper into advanced multi-agent systems with LangGraph, real-time multimodal reasoning, dynamic ChromaDB vector memory, and enterprise LLMOps.";
+        return "He's always pushing boundaries! 🌱 Right now Suriya is going deeper into AI agents with LangGraph, LLM evals, fine-tuning small models with LoRA, and LLMOps for production AI.";
     }
 
     // Hobbies / fun / personal
@@ -131,7 +131,7 @@ const getLocalResponse = (query: string): string => {
     }
 
     // Default Fallback
-    return "Hmm, I'm not sure about that one 🤔 — but I can tell you about Suriya's AI projects (RAG assistant, AI agents, eye tracking & deepfake proctoring), his skills, his experience as a Junior AI Engineer at Atna AI, or share his resume. What sounds interesting?";
+    return "Hmm, I'm not sure about that one 🤔 — but I can tell you about Suriya's AI projects (RAG assistant, AI agents, eye tracking & deepfake proctoring), his skills, his experience as an AI Engineer at Atna AI, or share his resume. What sounds interesting?";
 };
 
 export async function POST(req: Request) {

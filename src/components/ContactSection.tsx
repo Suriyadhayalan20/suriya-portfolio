@@ -100,7 +100,7 @@ export const ContactSection = () => {
           Contact
         </h2>
         <p className="mt-6 max-w-2xl text-center text-sm font-light leading-relaxed text-[#D7E2EA]/70 sm:text-base md:text-lg">
-          Looking for an AI Engineer with production experience in Agentic AI, Enterprise RAG, and Computer Vision? Let&apos;s connect.
+          Looking for an AI Engineer with production experience in LLM applications, RAG, AI agents and computer vision? Let&apos;s connect.
 
         </p>
       </div>

@@ -16,7 +16,7 @@ const kanit = Kanit({
 
 export const metadata = {
     title: "Suriya Dhayalan — AI Engineer",
-    description: "AI Engineer specializing in Agentic AI, Enterprise RAG, and Computer Vision systems.",
+    description: "AI Engineer building production LLM applications, RAG, AI agents, LLMOps and computer vision systems.",
 };
 
 export default function RootLayout({

@@ -2,12 +2,12 @@
   "profile": {
     "name": "Suriya Dhayalan",
     "shortName": "Suriya",
-    "tagline": "AI Engineer · Agentic AI · Enterprise RAG · Computer Vision",
+    "tagline": "AI Engineer · LLM Apps · RAG · AI Agents · LLMOps",
     "role": "AI Engineer",
-    "specialization": "AI Engineer · Agentic AI · Enterprise RAG · Computer Vision · Full-Stack",
+    "specialization": "AI Engineer · LLM Applications · RAG · AI Agents · Agentic AI · LLMOps · MLOps · Full-Stack Development",
     "location": "Chennai, India",
     "yearsOfExperience": "3",
-    "bio": "AI Engineer with 3 years of experience building and deploying production Generative AI, Agentic AI, and Computer Vision solutions. Specializing in autonomous multi-agent workflows with LangGraph, enterprise RAG platforms with ChromaDB and pgvector, real-time interview proctoring with OpenCV and MediaPipe, and automated LLMOps evaluation suites. Adept at bridging state-of-the-art foundation models (Gemini, Claude, GPT-4o) with resilient full-stack systems to solve high-impact business problems.",
+    "bio": "AI Engineer with 3 years of experience building production-focused Generative AI, Agentic AI and LLMOps solutions, with strong skills in Machine Learning, Deep Learning and NLP. I use LLMs, RAG, vector databases, semantic search, AI agents, function calling, computer vision and REST APIs to build AI products. I built an AI sales agent platform (SalesRocks), a meeting bot that catches deepfakes and liveness tricks, live eye tracking for interviews, and a multi-industry AI assistant with RAG (OpsMind). A professional who brought innovations to scale businesses 3X.",
     "avatarSvg": "/placeholder.svg",
     "social": {
       "github": "https://github.com/Suriyadhayalan20",
@@ -21,83 +21,89 @@
   "skills": {
     "categories": [
       {
-        "name": "Agentic AI & LLMs",
+        "name": "AI Integration & LLMs",
         "items": [
+          "OpenAI API",
+          "Anthropic API",
+          "Gemini API",
+          "Ollama",
+          "LangChain",
           "LangGraph",
-          "AI Agents",
-          "Multi-Agent Systems",
-          "Autonomous Workflows",
-          "Tool Calling / Function Calling",
-          "Human-in-the-Loop",
-          "Structured Outputs",
+          "Hugging Face",
           "Prompt Engineering",
-          "ReAct Framework"
-        ]
-      },
-      {
-        "name": "RAG & Vector Databases",
-        "items": [
-          "Retrieval-Augmented Generation (RAG)",
-          "ChromaDB",
-          "PostgreSQL + pgvector",
-          "Vector Embeddings",
-          "Semantic Search",
-          "Hybrid Search",
-          "Context Optimization",
-          "Reranking"
-        ]
-      },
-      {
-        "name": "Computer Vision & Multimodal AI",
-        "items": [
-          "YOLO11",
-          "OpenCV",
-          "MediaPipe (Iris & Face)",
-          "Deepfake Detection",
-          "Lip-Sync Detection",
-          "RapidOCR",
-          "Object Tracking",
+          "Tool Calling",
+          "Structured Outputs",
+          "LLM Evals",
           "Asynchronous Video Processing"
         ]
       },
       {
-        "name": "Foundation Models & APIs",
+        "name": "AI & Computer Vision",
         "items": [
-          "Google Gemini API",
-          "Anthropic Claude API",
-          "OpenAI API",
-          "LLM APIs",
-          "Multimodal LLMs",
-          "Streaming Responses",
-          "Model Fallbacks"
+          "LLMs",
+          "AI Agents",
+          "RAG",
+          "Embeddings",
+          "Vector Search",
+          "NLP",
+          "YOLO11",
+          "OpenCV",
+          "MediaPipe",
+          "RapidOCR",
+          "Object Detection & Tracking",
+          "OCR",
+          "Anomaly Detection"
         ]
       },
       {
-        "name": "LLMOps & Evaluation",
+        "name": "Machine Learning & Deep Learning",
         "items": [
-          "LLM Evals & Benchmarking",
           "Scikit-learn",
           "PyTorch",
-          "Anomaly Detection",
-          "PII Masking & Safe AI",
-          "Zod & Pydantic Validation",
-          "Docker",
-          "CUDA"
+          "TensorFlow.js",
+          "CNN",
+          "Fine-tuning (LoRA)",
+          "Linear Regression",
+          "Model Training & Evaluation",
+          "Image Classification",
+          "Image Preprocessing",
+          "Dataset Preparation"
         ]
       },
       {
-        "name": "Full-Stack AI Engineering",
+        "name": "Languages",
+        "items": ["Python", "C++", "JavaScript", "TypeScript", "SQL"]
+      },
+      {
+        "name": "Frontend / Backend",
         "items": [
-          "Python",
-          "TypeScript",
-          "JavaScript",
-          "FastAPI",
-          "Next.js",
           "React.js",
+          "Next.js",
           "Node.js",
-          "PostgreSQL",
-          "MongoDB",
-          "SQLAlchemy"
+          "Express.js",
+          "FastAPI",
+          "Flask",
+          "REST APIs",
+          "Tailwind CSS",
+          "NextAuth"
+        ]
+      },
+      {
+        "name": "Databases & Validation",
+        "items": ["PostgreSQL", "pgvector", "MongoDB", "SQLAlchemy", "Pydantic", "Zod"]
+      },
+      {
+        "name": "Tools & Infrastructure",
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Docker",
+          "Git",
+          "GitHub",
+          "Pytest",
+          "CUDA",
+          "CI/CD (GitHub Actions)",
+          "Azure"
         ]
       }
     ]
@@ -105,27 +111,30 @@
   "experience": [
     {
       "company": "Atna AI",
-      "role": "Junior AI Engineer",
+      "role": "AI Engineer",
       "period": "April 2026 – Present",
       "location": "Chennai, India",
-      "summary": "Architecting production Generative AI, Agentic AI workflows, and Computer Vision proctoring systems using LangGraph, Gemini, Claude, pgvector, and MediaPipe.",
+      "summary": "Fraud detection & identity verification platform. Building production AI: RAG and AI agents for the SalesRocks sales platform, a deepfake-catching meeting bot, and live eye tracking for interviews.",
       "highlights": [
-        "Built an AI sales platform (SalesRocks) with Ask AI (RAG) and an autonomous CRM agent (Do AI) using LangGraph, Gemini, Claude, and pgvector with human approval gates.",
-        "Built a meeting bot that automatically joins Google Meet, Teams, and Zoom interviews to detect deepfake faces, cloned voices, and liveness bypass attacks in real time.",
-        "Built live eye tracking and lip-sync detection with Python, OpenCV, and MediaPipe, identifying look-aways and audio-visual mismatches with automatic video proof capture.",
-        "Collected, curated, and balanced multimodal datasets for deepfake and lip-sync models, applying data augmentation to ensure high accuracy on real-world video."
+        "Built live eye tracking with Python, OpenCV and MediaPipe that follows the candidate's eyes, shows when they look away from the screen, and saves short video proof.",
+        "Built Ask AI in SalesRocks (AI sales platform): an AI chat that answers questions from sales calls, emails, leads and CRM records using RAG (Gemini embeddings + PostgreSQL pgvector) and shows the source of every answer.",
+        "Built Do AI in SalesRocks: an AI agent (LangGraph + tool calling) that plans CRM tasks like lead scoring, email drafts and deal updates, and runs them only after a person approves.",
+        "Made SalesRocks safe and reliable: Zod checks on AI output, PII masking before data reaches the AI, audit logs, 32 automatic AI eval checks, automatic failover between Gemini and Claude, and deployment on Azure.",
+        "Built a meeting bot that joins Google Meet, Teams and Zoom interviews and catches fake faces, face swaps, AI-cloned voices and liveness tricks.",
+        "Built a live dashboard with a risk score for each person, instant alerts, tab-switch tracking, captured frames and video recording, and risk reports that export to CSV, JSON and PDF.",
+        "Collected and cleaned face, video and voice datasets for deepfake detection, using augmentation and class balancing so the models work better on real interview videos."
       ]
     },
     {
-      "company": "Crayon Biz",
+      "company": "Crayon Biz (Client: Atna AI)",
       "role": "Software Developer",
       "period": "Dec 2025 – Mar 2026",
       "location": "Chennai, India",
-      "summary": "Developed fraud intelligence dashboards displaying KYC, KYB, document verification, and fraud signals through structured, user-friendly interfaces.",
+      "summary": "Worked on the Atna AI product (Crayon's partner client), building both the frontend and the backend of its fraud detection and identity verification platform. Based on this work, moved to Atna AI as an AI Engineer in April 2026.",
       "highlights": [
-        "Developed fraud intelligence dashboards displaying KYC, KYB, document verification, and fraud signals through structured, user-friendly interfaces.",
-        "Built reusable UI components and modular frontend architecture, improving development efficiency by 25%.",
-        "Integrated frontend applications with backend APIs to retrieve and display real-time operational data.",
+        "Built the platform's main modules: KYC, KYB, document verification and fraud signals, with clear, simple dashboards for verification results and risk.",
+        "Built backend APIs and connected the frontend to them to show real-time operational data.",
+        "Built reusable UI components and a modular frontend architecture, improving development efficiency by 25%.",
         "Converted design prototypes into production-ready, responsive UI components, improving cross-device responsiveness by 2×.",
         "Supported production deployments and version control workflows to ensure stable releases."
       ]
@@ -135,208 +144,120 @@
       "role": "Web Developer",
       "period": "Nov 2023 – Nov 2025",
       "location": "Chennai, India",
-      "summary": "Built outbound sales automation pipelines and integrated LLM-generated prospecting modules for healthcare GTM verticals.",
+      "summary": "Built outbound automation and AI-generated outreach for HealthBound Digital, iSource's healthcare B2B GTM vertical.",
       "highlights": [
-        "Contributed to HealthBound Digital, building outbound automation pipelines using React.js, Express.js, Node.js, and PostgreSQL.",
-        "Automated email and LinkedIn outreach workflows for lead enrichment, replacing manual discovery calls and boosting outreach efficiency by 60%.",
-        "Built modules to generate contextual AI outreach content and personalized messaging for healthcare prospecting.",
-        "Maintained and supported web applications across healthcare IT and digital marketing service lines."
+        "Contributed to HealthBound Digital, helping build and maintain an outbound automation product with React.js, Express.js, Node.js and PostgreSQL.",
+        "Automated email and LinkedIn outreach workflows for lead enrichment, replacing manual discovery and qualification calls and improving outreach efficiency by 60%.",
+        "Built modules that generate AI-written outreach content and messaging for healthcare prospecting.",
+        "Supported web development for the Digital Marketing and Healthcare IT services lines at iSource."
       ]
     }
   ],
   "projects": [
     {
-      "id": "opsmind",
-      "title": "OpsMind — Multi-Industry Agentic AI Platform",
-      "subtitle": "RAG · Structured Outputs · Multi-LLM",
-      "description": "One AI platform for many industries (Insurance, E-commerce, HR, Banking). A company adds its files and people ask questions in a chat; the AI answers only from those files with cited sources, and classifies support tickets into a strict JSON format. A new industry is added with a single YAML file — no code change.",
+      "id": "salesrocks-ai",
+      "title": "SalesRocks — AI Sales Platform",
+      "subtitle": "RAG · AI Agents · LLMOps",
+      "description": "An AI sales platform with Ask AI, a RAG chat over sales data, and Do AI, an agent that plans CRM tasks and runs them only after a person approves.",
       "highlights": [
-        "Config-driven multi-industry design: each industry (Insurance, E-commerce, HR, Banking) is one YAML file holding its system prompt, ticket categories, and few-shot examples — adding an industry needs zero code changes",
-        "Retrieval-Augmented Generation from scratch: section-based chunking, Gemini / Ollama embeddings, cosine-similarity retrieval over a JSON vector index, and answers that cite the source file and section or say \"I don't know\"",
-        "Measured RAG impact: on a 16-question eval set, factual accuracy went from 25% without RAG to 100% with RAG, and correct \"I don't know\" refusals from 0% to 100% (no invented answers)",
-        "Structured-output ticket classifier: returns category, priority, sentiment, summary and needs-human flag as validated JSON; prompt v2 raised accuracy on 24 labeled tickets to 92% category, 83% priority and 100% valid JSON",
-        "Provider-agnostic LLM layer: switch between Anthropic Claude, Google Gemini and local Ollama (Llama 3.2) with one .env setting, including streaming answers and automatic retry when the API is busy",
-        "Production-minded engineering: FastAPI with Pydantic validation, streaming chat UI, 44 automated pytest tests using a fake model (no API cost), Docker / docker-compose, and a written decision log for every design choice"
+        "Ask AI: answers questions from sales calls, emails, leads and CRM records using RAG (Gemini embeddings + PostgreSQL pgvector) and shows the source of every answer",
+        "Do AI: an AI agent built with LangGraph and tool calling that plans CRM tasks like lead scoring, email drafts and deal updates, with human approval before anything runs",
+        "Safe by design: Zod checks on AI output, PII masking before data reaches the AI, and audit logs",
+        "Reliable in production: 32 automatic AI eval checks, automatic failover between Gemini and Claude when one is down, deployed on Azure"
+      ],
+      "stack": [
+        "LangGraph",
+        "Tool Calling",
+        "RAG",
+        "Gemini API",
+        "Claude API",
+        "pgvector",
+        "PostgreSQL",
+        "Zod",
+        "LLM Evals",
+        "Azure"
+      ],
+      "role": "AI Engineer",
+      "year": "2026",
+      "link": "",
+      "image": "/images/salesrocks.png",
+      "highlight": true
+    },
+    {
+      "id": "atna-meeting-bot",
+      "title": "Meeting Bot — Deepfake & Liveness Detection",
+      "subtitle": "AI interview fraud detection",
+      "description": "A bot that joins Google Meet, Teams and Zoom interviews and catches fake faces, face swaps, AI-cloned voices and liveness tricks, with a live risk dashboard.",
+      "highlights": [
+        "Joins Google Meet, Microsoft Teams and Zoom interviews automatically",
+        "Catches fake faces, face swaps, AI-cloned voices and liveness tricks",
+        "Live dashboard with a risk score for each person, instant alerts, tab-switch tracking, captured frames and video recording",
+        "Risk reports that export to CSV, JSON and PDF",
+        "Face, video and voice datasets collected and cleaned with augmentation and class balancing so models work better on real interview videos"
+      ],
+      "stack": [
+        "Python",
+        "Deepfake Detection",
+        "TensorFlow.js",
+        "OpenCV",
+        "Dataset Preparation",
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "role": "AI Engineer",
+      "year": "2026",
+      "link": "",
+      "image": "/images/meeting%20bot%20dashboard.png",
+      "highlight": true
+    },
+    {
+      "id": "opsmind",
+      "title": "OpsMind — Multi-Industry AI Assistant with RAG",
+      "subtitle": "RAG · Structured Outputs · LoRA · Multi-LLM",
+      "description": "One AI assistant for Insurance, E-commerce, HR and Banking. It answers only from company files with sources, classifies support tickets into strict JSON, and adds a new industry with one YAML file.",
+      "highlights": [
+        "One AI assistant for 4 industries (Insurance, E-commerce, HR, Banking); each industry is one YAML file, so a new industry needs no code change",
+        "RAG built from scratch: section chunking, embeddings and cosine-similarity search; the AI answers only from company files and shows the source",
+        "Measured on a 16-question test set: correct answers went from 25% to 100%, and correct \"I don't know\" answers from 0% to 100%, with no made-up answers",
+        "Ticket classifier with structured JSON output (category, priority, sentiment, needs-human): prompt engineering reached 92% category accuracy and 100% valid JSON on 24 labeled tickets",
+        "Fine-tuned a small model (Qwen2.5-1.5B) with LoRA for the same ticket task",
+        "Works with Claude, Gemini and Ollama (free, runs locally); switch with one setting. Answers stream word by word, with auto-retry when the AI is busy",
+        "44 automatic tests with a fake AI (fast and free), CI/CD with GitHub Actions on every push, runs in Docker"
       ],
       "stack": [
         "Python",
         "FastAPI",
+        "Pydantic",
         "RAG",
+        "Embeddings",
         "Claude API",
         "Gemini API",
         "Ollama",
-        "Embeddings",
         "Structured Outputs",
-        "Pydantic",
+        "LoRA Fine-tuning",
         "Pytest",
         "Docker",
-        "LLM Evals"
+        "CI/CD"
       ],
       "role": "AI Engineer",
       "year": "2026",
       "link": "https://github.com/Suriyadhayalan20/OpsMind",
-      "image": ""
-    },
-    {
-      "id": "salesrocks-ai",
-      "title": "SalesRocks — Enterprise AI Sales Platform",
-      "subtitle": "RAG · Generative AI · AI Agents",
-      "description": "An enterprise AI sales platform featuring an interactive RAG assistant (Ask AI) and an autonomous CRM multi-agent system (Do AI) that plans, validates, and executes CRM workflows with human-in-the-loop oversight.",
-      "highlights": [
-        "Ask AI (Enterprise RAG): contextual question-answering across sales calls, emails, leads, and CRM records using Gemini embeddings and PostgreSQL + pgvector with source attribution and follow-up suggestions",
-        "Do AI (Autonomous Multi-Agent): built with LangGraph and tool calling to plan multi-step sales actions (lead scoring, email drafting, deal updates) requiring explicit human confirmation before execution",
-        "Safe AI & Evals: dual Zod schema validation, PII masking before inference, audit trails, and an automated LLM evaluation suite of 32 benchmark checks + 10 system invariant tests",
-        "AI Call Forensics: automated call transcription with Gemini and structured extraction of buyer sentiment, objections, and next steps via Claude structured outputs",
-        "Resilient multi-model gateway: automated fallback routing between Google Gemini and Anthropic Claude APIs to guarantee 99.9% availability"
-      ],
-      "stack": [
-        "LangGraph",
-        "Gemini API",
-        "Claude API",
-        "RAG",
-        "pgvector",
-        "PostgreSQL",
-        "Next.js",
-        "TypeScript",
-        "Zod",
-        "LLM Evals"
-      ],
-      "role": "Junior AI Engineer",
-      "year": "2026",
-      "link": "",
-      "image": "/images/salesrocks.png"
-    },
-    {
-      "id": "atna-meeting-guardian",
-      "title": "Meeting Bot — Deepfake Guardian",
-      "subtitle": "Real-time AI interview proctoring",
-      "description": "An autonomous interview monitoring bot that joins Google Meet, Microsoft Teams, and Zoom calls in real time to detect synthetic faces, cloned audio, and liveness bypass attacks.",
-      "highlights": [
-        "Autonomous meeting integration: headless bot that automatically joins scheduled video interviews across Google Meet, Zoom, and Teams to intercept live video/audio feeds",
-        "Deepfake & voice anti-spoofing: analyzes video frames and audio spectral patterns for face swaps, puppet attacks, lip desync, and cloned voices using deep learning models",
-        "Pluggable detector microservices: asynchronous frame-routing pipeline streaming to detector servers with local TensorFlow.js and audio heuristics fallback",
-        "Live proctoring dashboard: real-time threat telemetry, per-participant risk scores, forensic timeline markers, and instant cheating alerts"
-      ],
-      "stack": [
-        "Python",
-        "OpenCV",
-        "TensorFlow.js",
-        "Docker",
-        "ffmpeg",
-        "FastAPI",
-        "PostgreSQL",
-        "Next.js"
-      ],
-      "role": "Junior AI Engineer",
-      "year": "2026",
-      "link": "",
-      "image": "/images/meeting%20bot%20dashboard.png"
+      "image": "",
+      "highlight": true
     },
     {
       "id": "eye-tracking-proctoring",
-      "title": "Live Eye Tracking & Lip-Sync Detection",
-      "subtitle": "Real-time AI interview proctoring",
-      "description": "A computer vision proctoring engine that performs real-time iris-gaze tracking and audio-visual lip-sync verification during live interviews, capturing timestamped video proof for security audits.",
+      "title": "Live Eye Tracking for Interviews",
+      "subtitle": "Real-time computer vision",
+      "description": "Live eye tracking that follows the candidate's eyes during an interview, shows when they look away from the screen, and saves short video proof.",
       "highlights": [
-        "Real-time gaze & iris tracking: tracks 3D iris position and facial landmarks via Python, OpenCV, and MediaPipe to detect candidate look-aways, screen switching, or off-screen cheating",
-        "Audio-visual lip-sync verification: correlates lip motion landmarks against audio phonemes to detect proxy interviewers, lip dubbing, or pre-recorded audio feeds",
-        "Automated video evidence capture: triggers automatic recording and archival of short, timestamped video proof clips whenever anomaly thresholds are breached",
-        "Dataset curation & class balancing: collected, augmented, and balanced face, video, and audio datasets to maximize detection accuracy across diverse real-world lighting and accents",
-        "Zero-install clientless pipeline: runs low-latency inference over browser WebRTC streams with zero software installation required on the candidate's machine"
+        "Follows the candidate's eyes in real time with Python, OpenCV and MediaPipe",
+        "Shows when the candidate looks away from the screen",
+        "Saves short video proof of each look-away for review"
       ],
-      "stack": [
-        "Python",
-        "OpenCV",
-        "MediaPipe",
-        "FastAPI",
-        "Computer Vision",
-        "Docker",
-        "Asynchronous Video Processing"
-      ],
-      "role": "Junior AI Engineer",
-      "year": "2026",
-      "link": "",
-      "image": "/images/meeting%20bot%20dashboard.png"
-    },
-    {
-      "id": "vision-agent",
-      "title": "Vision Agent — Multi-Modal AI Assistant",
-      "subtitle": "Multi-Modal AI Agent · 13 AI Vision Tools",
-      "description": "An autonomous multi-modal AI agent that ingests images and high-resolution video streams to reason, inspect, and answer complex visual queries in natural language.",
-      "highlights": [
-        "13 specialized AI vision tools: seamlessly integrates YOLO11 object detection, RapidOCR text recognition, OpenCV YuNet face detection, scene classification, and optical flow tracking",
-        "Agentic tool routing & orchestration: dynamically decides and executes tool chains using LangGraph, OpenAI API, Anthropic Claude, and Gemini API via function calling",
-        "Asynchronous video processing: implements adaptive frame sampling and background processing queues to analyze long video streams with low latency",
-        "Interactive visual frontend: built with Next.js and FastAPI for real-time bounding box annotations, OCR text overlays, and conversational multi-turn Q&A"
-      ],
-      "stack": [
-        "Python",
-        "LangGraph",
-        "FastAPI",
-        "YOLO11",
-        "RapidOCR",
-        "OpenCV",
-        "Next.js",
-        "Gemini API",
-        "Claude API",
-        "Tool Calling"
-      ],
+      "stack": ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
       "role": "AI Engineer",
       "year": "2026",
-      "link": "",
-      "image": ""
-    },
-    {
-      "id": "autonomous-research-agent",
-      "title": "Autonomous AI Research Agent",
-      "subtitle": "Autonomous Multi-Agent Research",
-      "description": "An autonomous multi-agent research intelligence system that conducts deep web investigations, aggregates multi-source findings, evaluates credibility, and synthesizes structured analytical reports.",
-      "highlights": [
-        "LangGraph multi-agent graph: orchestrates specialized agent nodes (Planner, Web Researcher, Fact Checker, Writer) collaborating through cyclical state graphs",
-        "Dynamic web search & tool calling: autonomously queries search APIs, parses web contents, and recursively navigates links to extract authoritative information",
-        "ChromaDB vector memory & synthesis: utilizes ChromaDB for dynamic context storage, semantic deduping, and knowledge synthesis across long research sessions",
-        "Structured report generation: outputs comprehensive, citation-backed markdown dossiers with executive summaries, key findings, and data tables"
-      ],
-      "stack": [
-        "Python",
-        "LangGraph",
-        "ChromaDB",
-        "OpenAI API",
-        "Claude API",
-        "Tool Calling",
-        "FastAPI",
-        "Pydantic"
-      ],
-      "role": "AI Engineer",
-      "year": "2026",
-      "link": "",
-      "image": ""
-    },
-    {
-      "id": "electricity-bill-prediction",
-      "title": "AI Electricity Prediction & Energy Assistant",
-      "subtitle": "Predictive Modeling & Energy Assistant",
-      "description": "An intelligent energy forecasting and advisory platform that predicts electricity bills using ML regression models, paired with an LLM-powered tariff assistant utilizing ChromaDB for semantic retrieval.",
-      "highlights": [
-        "Predictive ML modeling: trained Scikit-learn regression models on historical consumption datasets to forecast upcoming billing cycles with high accuracy",
-        "ChromaDB vector tariff assistant: vectorized regional electricity tariff schedules and utility regulations into ChromaDB for instant semantic search and personalized tariff recommendations",
-        "Anomaly & surge detection: monitors consumption time-series data to flag unexpected usage spikes, power leakage, and billing anomalies",
-        "Production API & validation: built with FastAPI, Pydantic validation, React.js frontend, PostgreSQL, SQLAlchemy, and Docker containerization"
-      ],
-      "stack": [
-        "Python",
-        "ChromaDB",
-        "Scikit-learn",
-        "FastAPI",
-        "Pydantic",
-        "React.js",
-        "TypeScript",
-        "PostgreSQL",
-        "RAG",
-        "Docker"
-      ],
-      "role": "AI & ML Engineer",
-      "year": "2025",
       "link": "",
       "image": ""
     }
