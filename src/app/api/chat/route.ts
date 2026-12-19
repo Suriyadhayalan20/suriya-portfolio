@@ -6,7 +6,9 @@ const resumeLink = "/Suriya_Resume.pdf";
 
 const getLocalResponse = (query: string): string => {
     const q = query.toLowerCase();
-    const has = (...words: string[]) => words.some((w) => q.includes(w));
+    const escape = (w: string) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    // Match at the start of a word, so "hi" does not match "which" and "hey" does not match "they".
+    const has = (...words: string[]) => words.some((w) => new RegExp(`\\b${escape(w.trim())}`).test(q));
     // Whole-word match, so "ai" does not match "email" or "available".
     const hasWord = (...words: string[]) => words.some((w) => new RegExp(`\\b${w}\\b`).test(q));
 
@@ -16,13 +18,9 @@ const getLocalResponse = (query: string): string => {
     }
 
     // Greeting
-    if (has("hello", "hi ", "hey", "greeting", "good morning", "good evening", "namaste") || q.trim() === "hi") {
+    // Only a short hello: "hi, tell me about his projects" should answer the question instead.
+    if (q.split(/\s+/).length <= 4 && (hasWord("hello", "hi", "hey", "hii", "greetings", "namaste") || has("good morning", "good evening"))) {
         return "Hey there! 👋 So glad you stopped by. I'm here to chat about Suriya — his AI engineering work, the projects he's proud of, the tech he uses, or how to reach him. What are you curious about?";
-    }
-
-    // Who is Suriya / About
-    if (has("about", "summary", "tell me about", "who is suriya", "who's suriya", "introduce", "background", "profile", "describe")) {
-        return `Sure, happy to introduce him! 🙌 Suriya is an AI Engineer from ${profile.location} with ${profile.yearsOfExperience} years of experience building production Generative AI, Agentic AI and LLMOps solutions, with strong skills in Machine Learning, Deep Learning and NLP. He built SalesRocks (an AI sales platform with RAG and an AI agent), a meeting bot that catches deepfakes and liveness tricks, live eye tracking for interviews, and OpsMind (a multi-industry AI assistant with RAG). Want to explore a specific project or skill?`;
     }
 
     // RAG / search / vectors
@@ -32,12 +30,17 @@ const getLocalResponse = (query: string): string => {
 
     // Agents / LangGraph / tool calling / evals
     if (has("agent", "langgraph", "langraph", "tool call", "tool use", "function call", "do ai", "eval", "human in the loop", "approval", "multi-agent")) {
-        return "Agentic AI is one of Suriya's main specialties! 🛠️\n\n• SalesRocks Do AI: an AI agent (LangGraph + tool calling) that plans CRM tasks like lead scoring, email drafts and deal updates, and runs them only after a person approves.\n• Safe & reliable: Zod checks on AI output, PII masking, audit logs, 32 automatic AI eval checks, and automatic failover between Gemini and Claude.\n• OpsMind: structured-output ticket classifier (92% category accuracy, 100% valid JSON on 24 labeled tickets), plus a LoRA fine-tune of Qwen2.5-1.5B for the same task.";
+        return "Agentic AI is one of Suriya's main specialties! 🛠️\n\n• SalesRocks Do AI: an AI agent (LangGraph + tool calling) that plans CRM tasks like lead scoring, email drafts and deal updates, and runs them only after a person approves.\n• Safe & reliable: Zod checks on AI output, PII masking, audit logs, 32 automatic AI eval checks, and automatic failover between Gemini and Claude.\n• OpsMind: an agent with 12 tools where risky actions wait for human approval (also served over MCP), and a structured-output ticket classifier (92% category accuracy, 100% valid JSON on 24 labeled tickets).";
     }
 
     // Deepfake / computer vision / eye tracking
-    if (has("deepfake", "tensorflow", "mediapipe", "meeting guardian", "computer vision", "vision", "proctor", "interview", "eye tracking", "gaze", "liveness", "face swap")) {
+    if (has("deepfake", "tensorflow", "mediapipe", "meeting guardian", "computer vision", "vision", "proctor", "fraud", "eye tracking", "gaze", "liveness", "face swap")) {
         return "Suriya has built computer vision and interview fraud detection at Atna AI! 🤖\n\n• Live Eye Tracking: Python, OpenCV and MediaPipe follow the candidate's eyes, show when they look away from the screen, and save short video proof.\n• Meeting Bot: joins Google Meet, Teams and Zoom interviews and catches fake faces, face swaps, AI-cloned voices and liveness tricks.\n• Live dashboard: per-person risk scores, instant alerts, tab-switch tracking, video recording, and risk reports exported to CSV, JSON and PDF.";
+    }
+
+    // Who is Suriya / About
+    if (has("about", "summary", "tell me about", "who is suriya", "who's suriya", "introduce", "background", "profile", "describe")) {
+        return `Sure, happy to introduce him! 🙌 Suriya is an AI Engineer from ${profile.location} with ${profile.yearsOfExperience} years of experience building production Generative AI, Agentic AI and LLMOps solutions, with strong skills in Machine Learning, Deep Learning and NLP. He built SalesRocks (an AI sales platform with RAG and an AI agent), a meeting bot that catches deepfakes and liveness tricks, live eye tracking for interviews, and OpsMind (a multi-industry AI assistant with RAG). Want to explore a specific project or skill?`;
     }
 
     // General AI / LLM

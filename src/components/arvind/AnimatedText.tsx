@@ -26,15 +26,15 @@ export default function AnimatedText({
 
   const words = text.match(/\S+\s*/g) ?? [];
   const totalChars = text.length;
-  let charIndex = 0;
+  // Where each word starts in the whole text (worked out up front, no counter changed during render).
+  const wordStarts = words.map((_, i) => words.slice(0, i).reduce((sum, w) => sum + w.length, 0));
 
   return (
     <p ref={containerRef} className={className} style={style}>
       {words.map((word, wordIndex) => (
         <span key={`${word}-${wordIndex}`} className="inline-block whitespace-nowrap">
-          {word.split("").map((char) => {
-            const index = charIndex;
-            charIndex += 1;
+          {word.split("").map((char, charInWord) => {
+            const index = wordStarts[wordIndex] + charInWord;
 
             return (
               <AnimatedLetter

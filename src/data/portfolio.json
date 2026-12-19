@@ -72,7 +72,13 @@
       },
       {
         "name": "Languages",
-        "items": ["Python", "C++", "JavaScript", "TypeScript", "SQL"]
+        "items": [
+          "Python",
+          "C++",
+          "JavaScript",
+          "TypeScript",
+          "SQL"
+        ]
       },
       {
         "name": "Frontend / Backend",
@@ -90,7 +96,14 @@
       },
       {
         "name": "Databases & Validation",
-        "items": ["PostgreSQL", "pgvector", "MongoDB", "SQLAlchemy", "Pydantic", "Zod"]
+        "items": [
+          "PostgreSQL",
+          "pgvector",
+          "MongoDB",
+          "SQLAlchemy",
+          "Pydantic",
+          "Zod"
+        ]
       },
       {
         "name": "Tools & Infrastructure",
@@ -213,31 +226,30 @@
     {
       "id": "opsmind",
       "title": "OpsMind — Multi-Industry AI Assistant with RAG",
-      "subtitle": "RAG · Structured Outputs · LoRA · Multi-LLM",
-      "description": "One AI assistant for Insurance, E-commerce, HR and Banking. It answers only from company files with sources, classifies support tickets into strict JSON, and adds a new industry with one YAML file.",
+      "subtitle": "RAG · AI Agents · Evals · Multi-LLM",
+      "description": "One AI assistant for Insurance, E-commerce, HR, Banking and Hospital. It answers only from company files with sources, runs tools with human approval, sorts support tickets into strict JSON, and adds a new industry with one YAML file.",
       "highlights": [
-        "One AI assistant for 4 industries (Insurance, E-commerce, HR, Banking); each industry is one YAML file, so a new industry needs no code change",
-        "RAG built from scratch: section chunking, embeddings and cosine-similarity search; the AI answers only from company files and shows the source",
-        "Measured on a 16-question test set: correct answers went from 25% to 100%, and correct \"I don't know\" answers from 0% to 100%, with no made-up answers",
-        "Ticket classifier with structured JSON output (category, priority, sentiment, needs-human): prompt engineering reached 92% category accuracy and 100% valid JSON on 24 labeled tickets",
-        "Fine-tuned a small model (Qwen2.5-1.5B) with LoRA for the same ticket task",
-        "Works with Claude, Gemini and Ollama (free, runs locally); switch with one setting. Answers stream word by word, with auto-retry when the AI is busy",
-        "44 automatic tests with a fake AI (fast and free), CI/CD with GitHub Actions on every push, runs in Docker"
+        "One AI assistant for 5 industries; each industry is one YAML file, so a new industry needs no code change",
+        "RAG built from scratch with sources: correct answers went from 25% to 100% on a 16-question test set, and it says \"I don't know\" instead of making things up",
+        "AI agent with 12 tools (EMI, order tracking, block card, refunds, leave); risky actions wait for human approval; tools also served over MCP",
+        "Ticket classifier with structured JSON output: 92% category accuracy and 100% valid JSON on 24 labeled tickets",
+        "Photo check, voice input, PII masking, cost and latency metrics; works with Claude, Gemini and Ollama with automatic fallback",
+        "120+ automatic tests with a fake AI, LLM-as-a-judge evals, CI/CD with GitHub Actions, runs in Docker"
       ],
       "stack": [
         "Python",
         "FastAPI",
-        "Pydantic",
         "RAG",
         "Embeddings",
+        "AI Agents",
+        "Tool Calling",
+        "MCP",
         "Claude API",
         "Gemini API",
         "Ollama",
-        "Structured Outputs",
-        "LoRA Fine-tuning",
+        "LLM Evals",
         "Pytest",
-        "Docker",
-        "CI/CD"
+        "Docker"
       ],
       "role": "AI Engineer",
       "year": "2026",
@@ -255,7 +267,12 @@
         "Shows when the candidate looks away from the screen",
         "Saves short video proof of each look-away for review"
       ],
-      "stack": ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "Computer Vision"
+      ],
       "role": "AI Engineer",
       "year": "2026",
       "link": "",
